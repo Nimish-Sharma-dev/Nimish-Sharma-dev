@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="212" viewBox="0 0 580 212">
+  <defs>
+    <linearGradient id="repoBg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121a2b" />
+      <stop offset="100%" stop-color="#0b101b" />
+    </linearGradient>
+    <linearGradient id="repoBorder6" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3572A5" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+
+  
+  <!-- 3D Drop Shadow -->
+  <rect x="20.5" y="22.0" width="554.0" height="190.0" rx="16.0" fill="rgba(0,0,0,0.55)" />
+  <!-- 3D Extruded Back/Depth Slab -->
+  <rect x="16.5" y="16.0" width="554.0" height="190.0" rx="16.0" fill="#06090f" stroke="#1c2536" stroke-width="1" />
+  <!-- 3D Side Connector Fill -->
+  <polygon points="558.0,14.0 568.5,24.0 568.5,200.0 558.0,190.0" fill="#090e17" />
+  <!-- Front 3D Card Face -->
+  <rect x="8.0" y="6.0" width="554.0" height="190.0" rx="16.0" fill="url(#repoBg6)" stroke="url(#repoBorder6)" stroke-width="1.3" />
+  <!-- Top Specular Edge -->
+  <line x1="24.0" y1="7.2" x2="546.0" y2="7.2" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round" />
+
+
+  <!-- Rank 3D Pill -->
+  <rect x="26" y="24" width="44" height="22" rx="6" fill="rgba(57,211,83,0.14)" stroke="rgba(57,211,83,0.5)" stroke-width="1" />
+  <text x="48" y="39" text-anchor="middle" fill="#7ee787" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800">#06</text>
+
+  <!-- Language Pill -->
+  <circle cx="90" cy="35" r="5" fill="#3572A5" />
+  <text x="102" y="39" fill="#c9d1d9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600">Python</text>
+
+  <!-- 3D Extruded Repo Title -->
+  <text x="28" y="80" fill="#07130d" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900">Chess-bot</text>
+  <text x="26" y="78" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900">Chess-bot</text>
+
+  <!-- Description -->
+  <text x="26" y="106" fill="#9fb0c7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13">Search &amp; evaluation chess engine with tactical move…</text>
+
+  <!-- Mini 3D Momentum Skyline -->
+  <text x="484" y="38" text-anchor="middle" fill="#6e8099" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="0.8">3D MOMENTUM</text>
+  <g>
+<polygon points="421.0,144.0 428.0,147.8 428.0,151.8 421.0,148.0" fill="#1c2430" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="428.0,147.8 435.0,144.0 435.0,148.0 428.0,151.8" fill="#111822" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="428.0,140.2 435.0,144.0 428.0,147.8 421.0,144.0" fill="#2a3444" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><g>
+<polygon points="438.0,141.0 445.0,144.8 445.0,148.8 438.0,145.0" fill="#1c2430" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="445.0,144.8 452.0,141.0 452.0,145.0 445.0,148.8" fill="#111822" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="445.0,137.2 452.0,141.0 445.0,144.8 438.0,141.0" fill="#2a3444" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><g>
+<polygon points="455.0,131.0 462.0,134.8 462.0,151.8 455.0,148.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="462.0,134.8 469.0,131.0 469.0,148.0 462.0,151.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="462.0,127.2 469.0,131.0 462.0,134.8 455.0,131.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><g>
+<polygon points="472.0,95.0 479.0,98.8 479.0,148.8 472.0,145.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="479.0,98.8 486.0,95.0 486.0,145.0 479.0,148.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="479.0,91.2 486.0,95.0 479.0,98.8 472.0,95.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><g>
+<polygon points="489.0,98.0 496.0,101.8 496.0,151.8 489.0,148.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="496.0,101.8 503.0,98.0 503.0,148.0 496.0,151.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="496.0,94.2 503.0,98.0 496.0,101.8 489.0,98.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><g>
+<polygon points="506.0,95.0 513.0,98.8 513.0,148.8 506.0,145.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="513.0,98.8 520.0,95.0 520.0,145.0 513.0,148.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="513.0,91.2 520.0,95.0 513.0,98.8 506.0,95.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><g>
+<polygon points="523.0,98.0 530.0,101.8 530.0,151.8 523.0,148.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="530.0,101.8 537.0,98.0 537.0,148.0 530.0,151.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="530.0,94.2 537.0,98.0 530.0,101.8 523.0,98.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><g>
+<polygon points="540.0,117.0 547.0,120.8 547.0,148.8 540.0,145.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="547.0,120.8 554.0,117.0 554.0,145.0 547.0,148.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="547.0,113.2 554.0,117.0 547.0,120.8 540.0,117.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g>
+
+  <!-- Bottom Metrics Pills -->
+  <rect x="26" y="142" width="108" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
+  <polygon points="43,151 45.2,155.5 50,156.2 46.5,159.6 47.3,164.4 43,162.1 38.7,164.4 39.5,159.6 36,156.2 40.8,155.5" fill="#f59e0b" />
+  <text x="57" y="162" fill="#f59e0b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">0 stars</text>
+
+  <rect x="144" y="142" width="106" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
+  <circle cx="159" cy="153" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.6" />
+  <circle cx="167" cy="153" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.6" />
+  <circle cx="163" cy="164" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.6" />
+  <path d="M159,155.2 v2.5 c0,1.6 1.5,2.3 4,2.3 c2.5,0 4,-0.7 4,-2.3 v-2.5 M163,160 v1.8" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" />
+  <text x="176" y="162" fill="#38bdf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">0 forks</text>
+
+  <rect x="260" y="142" width="136" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
+  <line x1="272" y1="158" x2="288" y2="158" stroke="#39d353" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="280" cy="158" r="3.4" fill="#0d1422" stroke="#39d353" stroke-width="1.8" />
+  <text x="295" y="162" fill="#39d353" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">19 commits</text>
+</svg>

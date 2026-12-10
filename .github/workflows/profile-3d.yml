@@ -5,6 +5,12 @@ on:
     # Runs everyday at 18:00 UTC
     - cron: "0 18 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/**"
+      - "scripts/**"
 
 permissions:
   contents: write
@@ -23,11 +29,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Generate 3D Hero, Progression & Top Repo Cards
+        run: python3 scripts/generate_3d_profile.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: ${{ github.repository_owner }}
+
       - name: Commit & Push changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A .
-          if git commit -m "chore: update 3D contribution graph [skip ci]"; then
+          if git commit -m "chore: update 3D profile visuals [skip ci]"; then
             git push
           fi

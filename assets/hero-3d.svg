@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="55%" stop-color="#0d1522" />
+      <stop offset="100%" stop-color="#09131c" />
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#d2f8dc" />
+      <stop offset="100%" stop-color="#7ee787" />
+    </linearGradient>
+    <radialGradient id="orbGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#39d353" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="heroClip">
+      <rect x="14" y="12" width="1162" height="278" rx="18" />
+    </clipPath>
+  </defs>
+
+  
+  <!-- 3D Drop Shadow -->
+  <rect x="28.2" y="30.0" width="1162.0" height="278.0" rx="18.0" fill="rgba(0,0,0,0.55)" />
+  <!-- 3D Extruded Back/Depth Slab -->
+  <rect x="24.2" y="24.0" width="1162.0" height="278.0" rx="18.0" fill="#06090f" stroke="#1c2536" stroke-width="1" />
+  <!-- 3D Side Connector Fill -->
+  <polygon points="1172.0,20.0 1184.2,32.0 1184.2,296.0 1172.0,284.0" fill="#090e17" />
+  <!-- Front 3D Card Face -->
+  <rect x="14.0" y="12.0" width="1162.0" height="278.0" rx="18.0" fill="url(#heroBg)" stroke="url(#borderGlow)" stroke-width="1.3" />
+  <!-- Top Specular Edge -->
+  <line x1="32.0" y1="13.2" x2="1158.0" y2="13.2" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round" />
+
+
+  <g clip-path="url(#heroClip)">
+    <circle cx="940" cy="140" r="240" fill="url(#orbGreen)" />
+    <circle cx="1060" cy="210" r="210" fill="url(#orbCyan)" />
+    <circle cx="180" cy="70" r="180" fill="url(#orbCyan)" />
+    <line x1="392" y1="290" x2="582" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="430" y1="290" x2="620" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="468" y1="290" x2="658" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="506" y1="290" x2="696" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="544" y1="290" x2="734" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="582" y1="290" x2="772" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="620" y1="290" x2="810" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="658" y1="290" x2="848" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="696" y1="290" x2="886" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="734" y1="290" x2="924" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="772" y1="290" x2="962" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="810" y1="290" x2="1000" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="848" y1="290" x2="1038" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="886" y1="290" x2="1076" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="924" y1="290" x2="1114" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="962" y1="290" x2="1152" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="1000" y1="290" x2="1190" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="1038" y1="290" x2="1228" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="1076" y1="290" x2="1266" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="1114" y1="290" x2="1304" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="1152" y1="290" x2="1342" y2="170" stroke="rgba(56,189,248,0.09)" stroke-width="1" /><line x1="560" y1="180" x2="1160" y2="180" stroke="rgba(57,211,83,0.08)" stroke-width="1" /><line x1="560" y1="198" x2="1160" y2="198" stroke="rgba(57,211,83,0.08)" stroke-width="1" /><line x1="560" y1="216" x2="1160" y2="216" stroke="rgba(57,211,83,0.08)" stroke-width="1" /><line x1="560" y1="234" x2="1160" y2="234" stroke="rgba(57,211,83,0.08)" stroke-width="1" /><line x1="560" y1="252" x2="1160" y2="252" stroke="rgba(57,211,83,0.08)" stroke-width="1" /><line x1="560" y1="270" x2="1160" y2="270" stroke="rgba(57,211,83,0.08)" stroke-width="1" /><line x1="560" y1="288" x2="1160" y2="288" stroke="rgba(57,211,83,0.08)" stroke-width="1" />
+  </g>
+
+  <!-- 3D Isometric Floating Skyline Cluster -->
+  <g><polygon points="853,218 890,237 853,256 817,236" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="816.0,190.0 850.0,208.0 850.0,250.0 816.0,232.0" fill="#187930" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="850.0,208.0 884.0,190.0 884.0,232.0 850.0,250.0" fill="#0f5220" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="850.0,172.0 884.0,190.0 850.0,208.0 816.0,190.0" fill="#26a641" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="4.0s" begin="0.0s" repeatCount="indefinite" /></g><g><polygon points="919,236 956,255 919,274 883,254" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="882.0,182.0 916.0,200.0 916.0,268.0 882.0,250.0" fill="#239a3b" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="916.0,200.0 950.0,182.0 950.0,250.0 916.0,268.0" fill="#156826" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="916.0,164.0 950.0,182.0 916.0,200.0 882.0,182.0" fill="#39d353" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="4.5s" begin="0.3s" repeatCount="indefinite" /></g><g><polygon points="985,218 1022,237 985,256 949,236" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="948.0,180.0 982.0,198.0 982.0,250.0 948.0,232.0" fill="#0284c7" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="982.0,198.0 1016.0,180.0 1016.0,232.0 982.0,250.0" fill="#075985" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="982.0,162.0 1016.0,180.0 982.0,198.0 948.0,180.0" fill="#38bdf8" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="3.8s" begin="0.6s" repeatCount="indefinite" /></g><g><polygon points="919,198 956,217 919,236 883,216" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="882.0,116.0 916.0,134.0 916.0,230.0 882.0,212.0" fill="#2ea043" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="916.0,134.0 950.0,116.0 950.0,212.0 916.0,230.0" fill="#196c2e" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="916.0,98.0 950.0,116.0 916.0,134.0 882.0,116.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="5.0s" begin="0.2s" repeatCount="indefinite" /></g><g><polygon points="1051,238 1084,255 1051,272 1019,254" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="1018.0,214.0 1048.0,230.0 1048.0,266.0 1018.0,250.0" fill="#7e22ce" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="1048.0,230.0 1078.0,214.0 1078.0,250.0 1048.0,266.0" fill="#581c87" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="1048.0,198.0 1078.0,214.0 1048.0,230.0 1018.0,214.0" fill="#a855f7" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="4.2s" begin="0.8s" repeatCount="indefinite" /></g><g><polygon points="793,239 824,255 793,271 763,254" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="762.0,222.0 790.0,237.0 790.0,265.0 762.0,250.0" fill="#0891b2" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="790.0,237.0 818.0,222.0 818.0,250.0 790.0,265.0" fill="#155e75" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="790.0,207.0 818.0,222.0 790.0,237.0 762.0,222.0" fill="#22d3ee" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="3.6s" begin="0.5s" repeatCount="indefinite" /></g>
+
+  <!-- Status Pill -->
+  <rect x="64" y="42" width="338" height="28" rx="14" fill="rgba(57,211,83,0.10)" stroke="rgba(57,211,83,0.45)" stroke-width="1" />
+  <circle cx="82" cy="56" r="4.5" fill="#39d353">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="96" y="60" fill="#7ee787" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.1">UNDERGRAD BUILDER @ BMSIT&amp;M • BLR</text>
+
+  <!-- 3D Extruded Display Title -->
+  <text x="69" y="135" fill="#052e16" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" letter-spacing="1.5">NIMISH SHARMA</text>
+  <text x="66" y="132" fill="#14532d" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" letter-spacing="1.5">NIMISH SHARMA</text>
+  <text x="64" y="129" fill="url(#titleGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" letter-spacing="1.5">NIMISH SHARMA</text>
+
+  <text x="66" y="170" fill="#9fb0c7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="500">"Clone my repos, innovate, and tell me about it."  •  @Nimish-Sharma-dev</text>
+  <text x="66" y="196" fill="#6e8099" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">19 PUBLIC REPOS  |  996 CONTRIBUTIONS (1Y)  |  4 STARS</text>
+
+  <rect x="67" y="220" width="104" height="32" rx="8" fill="#05080f" stroke="#39d353" stroke-opacity="0.35" stroke-width="1" /><rect x="64" y="216" width="104" height="32" rx="8" fill="#121a28" stroke="#39d353" stroke-opacity="0.7" stroke-width="1.2" /><circle cx="79" cy="232" r="3.5" fill="#39d353" /><text x="90" y="236" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">SYSTEMS</text><rect x="187" y="220" width="104" height="32" rx="8" fill="#05080f" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" /><rect x="184" y="216" width="104" height="32" rx="8" fill="#121a28" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.2" /><circle cx="199" cy="232" r="3.5" fill="#38bdf8" /><text x="210" y="236" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">QUANT</text><rect x="293" y="220" width="104" height="32" rx="8" fill="#05080f" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1" /><rect x="290" y="216" width="104" height="32" rx="8" fill="#121a28" stroke="#a855f7" stroke-opacity="0.7" stroke-width="1.2" /><circle cx="305" cy="232" r="3.5" fill="#a855f7" /><text x="316" y="236" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">AI / ML</text><rect x="407" y="220" width="124" height="32" rx="8" fill="#05080f" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1" /><rect x="404" y="216" width="124" height="32" rx="8" fill="#121a28" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="1.2" /><circle cx="419" cy="232" r="3.5" fill="#f59e0b" /><text x="430" y="236" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">FULL-STACK</text>
+</svg>

@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <defs>
+    <linearGradient id="progBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#0d1420" />
+    </linearGradient>
+    <linearGradient id="miniCardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131c2e" />
+      <stop offset="100%" stop-color="#0d1320" />
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+
+  
+  <!-- 3D Drop Shadow -->
+  <rect x="24.2" y="26.0" width="1172.0" height="594.0" rx="20.0" fill="rgba(0,0,0,0.55)" />
+  <!-- 3D Extruded Back/Depth Slab -->
+  <rect x="20.2" y="20.0" width="1172.0" height="594.0" rx="20.0" fill="#06090f" stroke="#1c2536" stroke-width="1" />
+  <!-- 3D Side Connector Fill -->
+  <polygon points="1178.0,16.0 1190.2,28.0 1190.2,608.0 1178.0,596.0" fill="#090e17" />
+  <!-- Front 3D Card Face -->
+  <rect x="10.0" y="8.0" width="1172.0" height="594.0" rx="20.0" fill="url(#progBg)" stroke="url(#borderGlow)" stroke-width="1.3" />
+  <!-- Top Specular Edge -->
+  <line x1="30.0" y1="9.2" x2="1162.0" y2="9.2" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round" />
+
+
+  <text x="36" y="46" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="0.6">PROJECT PROGRESSION &amp; ALL-TIME RECORDS</text>
+  <text x="1162" y="45" text-anchor="end" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">LIVE TELEMETRY • @Nimish-Sharma-dev</text>
+
+  
+  <!-- 3D Drop Shadow -->
+  <rect x="45.6" y="89.0" width="270.0" height="152.0" rx="14.0" fill="rgba(0,0,0,0.55)" />
+  <!-- 3D Extruded Back/Depth Slab -->
+  <rect x="41.6" y="83.0" width="270.0" height="152.0" rx="14.0" fill="#06090f" stroke="#1c2536" stroke-width="1" />
+  <!-- 3D Side Connector Fill -->
+  <polygon points="300.0,82.0 309.6,91.0 309.6,229.0 300.0,220.0" fill="#090e17" />
+  <!-- Front 3D Card Face -->
+  <rect x="34.0" y="74.0" width="270.0" height="152.0" rx="14.0" fill="url(#miniCardGrad)" stroke="#39d353" stroke-width="1.3" />
+  <!-- Top Specular Edge -->
+  <line x1="48.0" y1="75.2" x2="290.0" y2="75.2" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round" />
+<polygon points="269,125 288,135 269,145 251,134" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="250.0,108.0 266.0,117.0 266.0,139.0 250.0,130.0" fill="#1c7d32" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="266.0,117.0 282.0,108.0 282.0,130.0 266.0,139.0" fill="#114d1f" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="266.0,99.0 282.0,108.0 266.0,117.0 250.0,108.0" fill="#4ee369" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="52" y="102" fill="#39d353" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.1">MAX COMMITS</text><text x="52" y="152" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="900">42</text><text x="106" y="150" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">commits</text><text x="52" y="182" fill="#d0d7de" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Top Repo: monte-carlo-quant</text><text x="52" y="206" fill="#7d8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">All-Time Repo Total: 169</text>
+  <!-- 3D Drop Shadow -->
+  <rect x="337.6" y="89.0" width="270.0" height="152.0" rx="14.0" fill="rgba(0,0,0,0.55)" />
+  <!-- 3D Extruded Back/Depth Slab -->
+  <rect x="333.6" y="83.0" width="270.0" height="152.0" rx="14.0" fill="#06090f" stroke="#1c2536" stroke-width="1" />
+  <!-- 3D Side Connector Fill -->
+  <polygon points="592.0,82.0 601.6,91.0 601.6,229.0 592.0,220.0" fill="#090e17" />
+  <!-- Front 3D Card Face -->
+  <rect x="326.0" y="74.0" width="270.0" height="152.0" rx="14.0" fill="url(#miniCardGrad)" stroke="#38bdf8" stroke-width="1.3" />
+  <!-- Top Specular Edge -->
+  <line x1="340.0" y1="75.2" x2="582.0" y2="75.2" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round" />
+<polygon points="561,125 580,135 561,145 543,134" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="542.0,108.0 558.0,117.0 558.0,139.0 542.0,130.0" fill="#0284c7" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="558.0,117.0 574.0,108.0 574.0,130.0 558.0,139.0" fill="#075985" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="558.0,99.0 574.0,108.0 558.0,117.0 542.0,108.0" fill="#5cd0ff" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="344" y="102" fill="#38bdf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.1">MAX PRs &amp; MERGES</text><text x="344" y="152" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="900">10</text><text x="398" y="150" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">PRs</text><text x="344" y="182" fill="#d0d7de" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Peak Repo: monte-carlo-quant (3)</text><text x="344" y="206" fill="#7d8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">1Y PRs: 10  •  Reviews: 4</text>
+  <!-- 3D Drop Shadow -->
+  <rect x="629.6" y="89.0" width="270.0" height="152.0" rx="14.0" fill="rgba(0,0,0,0.55)" />
+  <!-- 3D Extruded Back/Depth Slab -->
+  <rect x="625.6" y="83.0" width="270.0" height="152.0" rx="14.0" fill="#06090f" stroke="#1c2536" stroke-width="1" />
+  <!-- 3D Side Connector Fill -->
+  <polygon points="884.0,82.0 893.6,91.0 893.6,229.0 884.0,220.0" fill="#090e17" />
+  <!-- Front 3D Card Face -->
+  <rect x="618.0" y="74.0" width="270.0" height="152.0" rx="14.0" fill="url(#miniCardGrad)" stroke="#f59e0b" stroke-width="1.3" />
+  <!-- Top Specular Edge -->
+  <line x1="632.0" y1="75.2" x2="874.0" y2="75.2" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round" />
+<polygon points="853,125 872,135 853,145 835,134" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="834.0,108.0 850.0,117.0 850.0,139.0 834.0,130.0" fill="#b45309" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="850.0,117.0 866.0,108.0 866.0,130.0 850.0,139.0" fill="#78350f" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="850.0,99.0 866.0,108.0 850.0,117.0 834.0,108.0" fill="#fbbf24" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="636" y="102" fill="#f59e0b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.1">MAX STARS</text><text x="636" y="152" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="900">2</text><text x="667" y="150" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">stars</text><text x="636" y="182" fill="#d0d7de" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Top Repo: monte-carlo-quant</text><text x="636" y="206" fill="#7d8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Total Stars: 4  •  Forks: 4</text>
+  <!-- 3D Drop Shadow -->
+  <rect x="921.6" y="89.0" width="270.0" height="152.0" rx="14.0" fill="rgba(0,0,0,0.55)" />
+  <!-- 3D Extruded Back/Depth Slab -->
+  <rect x="917.6" y="83.0" width="270.0" height="152.0" rx="14.0" fill="#06090f" stroke="#1c2536" stroke-width="1" />
+  <!-- 3D Side Connector Fill -->
+  <polygon points="1176.0,82.0 1185.7,91.0 1185.7,229.0 1176.0,220.0" fill="#090e17" />
+  <!-- Front 3D Card Face -->
+  <rect x="910.0" y="74.0" width="270.0" height="152.0" rx="14.0" fill="url(#miniCardGrad)" stroke="#a855f7" stroke-width="1.3" />
+  <!-- Top Specular Edge -->
+  <line x1="924.0" y1="75.2" x2="1166.0" y2="75.2" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round" />
+<polygon points="1145,125 1164,135 1145,145 1127,134" fill="rgba(0,0,0,0.45)" />
+<g>
+<polygon points="1126.0,108.0 1142.0,117.0 1142.0,139.0 1126.0,130.0" fill="#7e22ce" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="1142.0,117.0 1158.0,108.0 1158.0,130.0 1142.0,139.0" fill="#581c87" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="1142.0,99.0 1158.0,108.0 1142.0,117.0 1126.0,108.0" fill="#c084fc" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="928" y="102" fill="#a855f7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.1">PEAK STREAK &amp; DAY</text><text x="928" y="152" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="900">61d</text><text x="1005" y="150" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">streak</text><text x="928" y="182" fill="#d0d7de" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Best Day: 9 (2026-10-03)</text><text x="928" y="206" fill="#7d8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Active Streak: 2 days</text>
+  
+  <!-- 3D Drop Shadow -->
+  <rect x="46.5" y="272.0" width="738.0" height="326.0" rx="16.0" fill="rgba(0,0,0,0.55)" />
+  <!-- 3D Extruded Back/Depth Slab -->
+  <rect x="42.5" y="266.0" width="738.0" height="326.0" rx="16.0" fill="#06090f" stroke="#1c2536" stroke-width="1" />
+  <!-- 3D Side Connector Fill -->
+  <polygon points="768.0,264.0 778.5,274.0 778.5,586.0 768.0,576.0" fill="#090e17" />
+  <!-- Front 3D Card Face -->
+  <rect x="34.0" y="256.0" width="738.0" height="326.0" rx="16.0" fill="url(#miniCardGrad)" stroke="rgba(57,211,83,0.45)" stroke-width="1.3" />
+  <!-- Top Specular Edge -->
+  <line x1="50.0" y1="257.2" x2="756.0" y2="257.2" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round" />
+<text x="56" y="288" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800">3D MONTHLY PROGRESSION SKYLINE</text><text x="750" y="288" text-anchor="end" fill="#7ee787" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">LAST 12 MONTHS ACTIVITY</text><line x1="60" y1="348" x2="746" y2="348" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" /><line x1="60" y1="394" x2="746" y2="394" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" /><line x1="60" y1="440" x2="746" y2="440" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" /><line x1="60" y1="486" x2="746" y2="486" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" /><polygon points="91.0,515 112.0,525 91.0,535 71.0,524" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 21.4" to="0 0" dur="0.9s" begin="0.00s" fill="freeze" />
+<polygon points="70.0,498.6 88.0,507.6 88.0,529.0 70.0,520.0" fill="#0284c7" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="88.0,507.6 106.0,498.6 106.0,520.0 88.0,529.0" fill="#075985" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="88.0,489.6 106.0,498.6 88.0,507.6 70.0,498.6" fill="#38bdf8" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="88.0" y="483.6" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">21</text><text x="88.0" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Jan</text><polygon points="149.72727272727272,511 170.72727272727272,521 149.72727272727272,531 129.72727272727272,520" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 27.6" to="0 0" dur="0.9s" begin="0.05s" fill="freeze" />
+<polygon points="128.7,488.4 146.7,497.4 146.7,525.0 128.7,516.0" fill="#0284c7" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="146.7,497.4 164.7,488.4 164.7,516.0 146.7,525.0" fill="#075985" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="146.7,479.4 164.7,488.4 146.7,497.4 128.7,488.4" fill="#38bdf8" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="146.7" y="473.4" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">27</text><text x="146.7" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Feb</text><polygon points="208.45454545454544,515 229.45454545454544,525 208.45454545454544,535 188.45454545454544,524" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 40.0" to="0 0" dur="0.9s" begin="0.10s" fill="freeze" />
+<polygon points="187.5,431.2 205.5,440.2 205.5,529.0 187.5,520.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="205.5,440.2 223.5,431.2 223.5,520.0 205.5,529.0" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="205.5,422.2 223.5,431.2 205.5,440.2 187.5,431.2" fill="#39d353" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="205.5" y="416.2" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">87</text><text x="205.5" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Mar</text><polygon points="267.1818181818182,511 288.1818181818182,521 267.1818181818182,531 247.1818181818182,520" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 40.0" to="0 0" dur="0.9s" begin="0.15s" fill="freeze" />
+<polygon points="246.2,369.1 264.2,378.1 264.2,525.0 246.2,516.0" fill="#2ea043" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="264.2,378.1 282.2,369.1 282.2,516.0 264.2,525.0" fill="#196c2e" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="264.2,360.1 282.2,369.1 264.2,378.1 246.2,369.1" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="264.2" y="354.1" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">144</text><text x="264.2" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Apr</text><polygon points="325.9090909090909,515 346.9090909090909,525 325.9090909090909,535 305.9090909090909,524" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 40.0" to="0 0" dur="0.9s" begin="0.20s" fill="freeze" />
+<polygon points="304.9,407.8 322.9,416.8 322.9,529.0 304.9,520.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="322.9,416.8 340.9,407.8 340.9,520.0 322.9,529.0" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="322.9,398.8 340.9,407.8 322.9,416.8 304.9,407.8" fill="#39d353" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="322.9" y="392.8" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">110</text><text x="322.9" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">May</text><polygon points="384.6363636363636,511 405.6363636363636,521 384.6363636363636,531 364.6363636363636,520" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 28.6" to="0 0" dur="0.9s" begin="0.25s" fill="freeze" />
+<polygon points="363.6,487.4 381.6,496.4 381.6,525.0 363.6,516.0" fill="#0284c7" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="381.6,496.4 399.6,487.4 399.6,516.0 381.6,525.0" fill="#075985" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="381.6,478.4 399.6,487.4 381.6,496.4 363.6,487.4" fill="#38bdf8" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="381.6" y="472.4" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">28</text><text x="381.6" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Jun</text><polygon points="443.3636363636364,515 464.3636363636364,525 443.3636363636364,535 423.3636363636364,524" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 40.0" to="0 0" dur="0.9s" begin="0.30s" fill="freeze" />
+<polygon points="422.4,463.9 440.4,472.9 440.4,529.0 422.4,520.0" fill="#0284c7" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="440.4,472.9 458.4,463.9 458.4,520.0 440.4,529.0" fill="#075985" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="440.4,454.9 458.4,463.9 440.4,472.9 422.4,463.9" fill="#38bdf8" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="440.4" y="448.9" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">55</text><text x="440.4" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Jul</text><polygon points="502.09090909090907,511 523.090909090909,521 502.09090909090907,531 482.09090909090907,520" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 40.0" to="0 0" dur="0.9s" begin="0.35s" fill="freeze" />
+<polygon points="481.1,448.7 499.1,457.7 499.1,525.0 481.1,516.0" fill="#0284c7" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="499.1,457.7 517.1,448.7 517.1,516.0 499.1,525.0" fill="#075985" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="499.1,439.7 517.1,448.7 499.1,457.7 481.1,448.7" fill="#38bdf8" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="499.1" y="433.7" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">66</text><text x="499.1" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Aug</text><polygon points="560.8181818181818,515 581.8181818181818,525 560.8181818181818,535 540.8181818181818,524" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 40.0" to="0 0" dur="0.9s" begin="0.40s" fill="freeze" />
+<polygon points="539.8,381.2 557.8,390.2 557.8,529.0 539.8,520.0" fill="#2ea043" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="557.8,390.2 575.8,381.2 575.8,520.0 557.8,529.0" fill="#196c2e" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="557.8,372.2 575.8,381.2 557.8,390.2 539.8,381.2" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="557.8" y="366.2" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">136</text><text x="557.8" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Sep</text><polygon points="619.5454545454545,511 640.5454545454545,521 619.5454545454545,531 599.5454545454545,520" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 40.0" to="0 0" dur="0.9s" begin="0.45s" fill="freeze" />
+<polygon points="598.5,366.0 616.5,375.0 616.5,525.0 598.5,516.0" fill="#2ea043" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="616.5,375.0 634.5,366.0 634.5,516.0 616.5,525.0" fill="#196c2e" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="616.5,357.0 634.5,366.0 616.5,375.0 598.5,366.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="616.5" y="351.0" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">147</text><text x="616.5" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Oct</text><polygon points="678.2727272727273,515 699.2727272727273,525 678.2727272727273,535 658.2727272727273,524" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 40.0" to="0 0" dur="0.9s" begin="0.50s" fill="freeze" />
+<polygon points="657.3,374.1 675.3,383.1 675.3,529.0 657.3,520.0" fill="#2ea043" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="675.3,383.1 693.3,374.1 693.3,520.0 675.3,529.0" fill="#196c2e" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="675.3,365.1 693.3,374.1 675.3,383.1 657.3,374.1" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="675.3" y="359.1" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">143</text><text x="675.3" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Nov</text><polygon points="737.0,511 758.0,521 737.0,531 717.0,520" fill="rgba(0,0,0,0.45)" />
+<g>
+<animateTransform attributeName="transform" type="translate" from="0 25.5" to="0 0" dur="0.9s" begin="0.55s" fill="freeze" />
+<polygon points="716.0,490.5 734.0,499.5 734.0,525.0 716.0,516.0" fill="#0284c7" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="734.0,499.5 752.0,490.5 752.0,516.0 734.0,525.0" fill="#075985" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="734.0,481.5 752.0,490.5 734.0,499.5 716.0,490.5" fill="#38bdf8" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="734.0" y="475.5" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">25</text><text x="734.0" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Dec</text>
+  
+  <!-- 3D Drop Shadow -->
+  <rect x="808.5" y="272.0" width="366.0" height="326.0" rx="16.0" fill="rgba(0,0,0,0.55)" />
+  <!-- 3D Extruded Back/Depth Slab -->
+  <rect x="804.5" y="266.0" width="366.0" height="326.0" rx="16.0" fill="#06090f" stroke="#1c2536" stroke-width="1" />
+  <!-- 3D Side Connector Fill -->
+  <polygon points="1158.0,264.0 1168.5,274.0 1168.5,586.0 1158.0,576.0" fill="#090e17" />
+  <!-- Front 3D Card Face -->
+  <rect x="796.0" y="256.0" width="366.0" height="326.0" rx="16.0" fill="url(#miniCardGrad)" stroke="rgba(56,189,248,0.45)" stroke-width="1.3" />
+  <!-- Top Specular Edge -->
+  <line x1="812.0" y1="257.2" x2="1146.0" y2="257.2" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round" />
+<text x="818" y="288" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800">3D TECH PRISMS</text><text x="1140" y="288" text-anchor="end" fill="#38bdf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">CODEBASE SHARE</text><text x="820" y="328" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700">Python</text><text x="1138" y="328" text-anchor="end" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">51.5%</text><rect x="820" y="336" width="314.0" height="14" rx="5" fill="#0c121e" stroke="#1e293b" stroke-width="1" /><rect x="822" y="339" width="314.0" height="14" rx="5" fill="rgba(0,0,0,0.45)" /><rect x="820" y="336" width="314.0" height="13" rx="5" fill="#3572A5" stroke="rgba(255,255,255,0.28)" stroke-width="0.8" /><line x1="824" y1="338" x2="1130.0" y2="338" stroke="rgba(255,255,255,0.38)" stroke-width="1.4" stroke-linecap="round" /><text x="820" y="376" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700">TypeScript</text><text x="1138" y="376" text-anchor="end" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">24.2%</text><rect x="820" y="384" width="314.0" height="14" rx="5" fill="#0c121e" stroke="#1e293b" stroke-width="1" /><rect x="822" y="387" width="147.8" height="14" rx="5" fill="rgba(0,0,0,0.45)" /><rect x="820" y="384" width="147.8" height="13" rx="5" fill="#3178C6" stroke="rgba(255,255,255,0.28)" stroke-width="0.8" /><line x1="824" y1="386" x2="963.8" y2="386" stroke="rgba(255,255,255,0.38)" stroke-width="1.4" stroke-linecap="round" /><text x="820" y="424" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700">HTML</text><text x="1138" y="424" text-anchor="end" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">16.2%</text><rect x="820" y="432" width="314.0" height="14" rx="5" fill="#0c121e" stroke="#1e293b" stroke-width="1" /><rect x="822" y="435" width="98.5" height="14" rx="5" fill="rgba(0,0,0,0.45)" /><rect x="820" y="432" width="98.5" height="13" rx="5" fill="#F1E05A" stroke="rgba(255,255,255,0.28)" stroke-width="0.8" /><line x1="824" y1="434" x2="914.5" y2="434" stroke="rgba(255,255,255,0.38)" stroke-width="1.4" stroke-linecap="round" /><text x="820" y="472" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700">JavaScript</text><text x="1138" y="472" text-anchor="end" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">8.1%</text><rect x="820" y="480" width="314.0" height="14" rx="5" fill="#0c121e" stroke="#1e293b" stroke-width="1" /><rect x="822" y="483" width="49.3" height="14" rx="5" fill="rgba(0,0,0,0.45)" /><rect x="820" y="480" width="49.3" height="13" rx="5" fill="#F1E05A" stroke="rgba(255,255,255,0.28)" stroke-width="0.8" /><line x1="824" y1="482" x2="865.3" y2="482" stroke="rgba(255,255,255,0.38)" stroke-width="1.4" stroke-linecap="round" />
+</svg>

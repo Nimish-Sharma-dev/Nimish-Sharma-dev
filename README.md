@@ -1,52 +1,32 @@
 <div align="center">
 
-# 💫 Hey there, I'm Nimish Sharma!
+<img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/hero-3d.svg" width="100%" alt="Nimish Sharma — 3D Isometric Profile" />
 
+<br />
+
+### 🌐 3D Contribution Skyline
+
+<img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="Nimish's 3D Contribution Skyline" />
+
+<br />
+
+### 📈 Project Progression & Records
+
+<img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/progress-3d.svg" width="100%" alt="Project Progression, Max Commits, Max PRs, Max Stars & 3D Skyline" />
+
+<br />
+
+### 🚀 Top Repositories
+
+<!-- TOP-REPOS:START -->
 <p align="center">
-  <b>Undergrad Builder @ BMSIT&M &bull; Bangalore, India</b><br>
-  <i>"Clone my repos, innovate, and tell me about it!"</i>
+  <a href="https://github.com/Nimish-Sharma-dev/monte-carlo-quant"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-1.svg" width="49%" alt="monte-carlo-quant" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/trading-rag"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-2.svg" width="49%" alt="trading-rag" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/Stock-screener-dashboard"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-3.svg" width="49%" alt="Stock-screener-dashboard" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/ai-latex-cli"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-4.svg" width="49%" alt="ai-latex-cli" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/FlowStack"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-5.svg" width="49%" alt="FlowStack" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/Chess-bot"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-6.svg" width="49%" alt="Chess-bot" /></a>
 </p>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nimish-sharma-b40414386)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=nimishsharma0211@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nimish-Sharma-dev)
-
----
-
-### 🌐 3D Contribution Calendar
-
-<!-- GitHub 3D Contribution Graph -->
-<a href="https://github.com/Nimish-Sharma-dev">
-  <img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Nimish's 3D Contribution Graph" />
-</a>
-
----
-
-</div>
-
-### 🚀 About Me
-
-- 💻 **Passionate Builder**: Crafting full-stack systems, quant strategies, and AI-driven apps.
-- 🎓 **Student**: Undergraduate in Computer Science & Engineering at **BMSIT&M**, Bangalore.
-- ⚡ **Current Focus**: Scalable distributed applications, financial algorithms & modern web dev.
-- 🤝 **Collaboration**: Always open to collaborate on open-source projects and groundbreaking ideas!
-
-<div align="center">
-
----
-
-### 🛠️ Languages & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
+<!-- TOP-REPOS:END -->
 
 </div>
