@@ -20,12 +20,12 @@
 
 <!-- TOP-REPOS:START -->
 <p align="center">
-  <a href="https://github.com/Nimish-Sharma-dev/monte-carlo-quant"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-1.svg" width="49%" alt="monte-carlo-quant" /></a>
-  <a href="https://github.com/Nimish-Sharma-dev/trading-rag"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-2.svg" width="49%" alt="trading-rag" /></a>
-  <a href="https://github.com/Nimish-Sharma-dev/Stock-screener-dashboard"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-3.svg" width="49%" alt="Stock-screener-dashboard" /></a>
-  <a href="https://github.com/Nimish-Sharma-dev/ai-latex-cli"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-4.svg" width="49%" alt="ai-latex-cli" /></a>
-  <a href="https://github.com/Nimish-Sharma-dev/FlowStack"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-5.svg" width="49%" alt="FlowStack" /></a>
-  <a href="https://github.com/Nimish-Sharma-dev/Chess-bot"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-6.svg" width="49%" alt="Chess-bot" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/prompts2project-to-reports-"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-1.svg" width="49%" alt="prompts2project-to-reports-" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/Hollowmere"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-2.svg" width="49%" alt="Hollowmere" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/Achilles"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-3.svg" width="49%" alt="Achilles" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/burrow-"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-4.svg" width="49%" alt="burrow-" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/Pengu"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-5.svg" width="49%" alt="Pengu" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/Desktop_pet_study_along"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-6.svg" width="49%" alt="Desktop_pet_study_along" /></a>
 </p>
 <!-- TOP-REPOS:END -->
 
