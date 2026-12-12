@@ -46,7 +46,7 @@
 <polygon points="250.0,108.0 266.0,117.0 266.0,139.0 250.0,130.0" fill="#1c7d32" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
 <polygon points="266.0,117.0 282.0,108.0 282.0,130.0 266.0,139.0" fill="#114d1f" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
 <polygon points="266.0,99.0 282.0,108.0 266.0,117.0 250.0,108.0" fill="#4ee369" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
-</g><text x="52" y="102" fill="#39d353" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.1">MAX COMMITS</text><text x="52" y="152" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="900">49</text><text x="106" y="150" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">commits</text><text x="52" y="182" fill="#d0d7de" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Top Repo: prompts2project-to…</text><text x="52" y="206" fill="#7d8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">All-Time Repo Total: 187</text>
+</g><text x="52" y="102" fill="#39d353" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.1">MAX COMMITS</text><text x="52" y="152" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="900">49</text><text x="106" y="150" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">commits</text><text x="52" y="182" fill="#d0d7de" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">Top Repo: prompts2project-to…</text><text x="52" y="206" fill="#7d8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">All-Time Repo Total: 189</text>
   <!-- 3D Drop Shadow -->
   <rect x="337.6" y="89.0" width="270.0" height="152.0" rx="14.0" fill="rgba(0,0,0,0.55)" />
   <!-- 3D Extruded Back/Depth Slab -->
@@ -175,10 +175,10 @@
 </g><text x="675.3" y="355.0" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">40</text><text x="675.3" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Nov</text><polygon points="737.0,511 758.0,521 737.0,531 717.0,520" fill="rgba(0,0,0,0.45)" />
 <g>
 <animateTransform attributeName="transform" type="translate" from="0 40.0" to="0 0" dur="0.9s" begin="0.55s" fill="freeze" />
-<polygon points="716.0,388.5 734.0,397.5 734.0,525.0 716.0,516.0" fill="#2ea043" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="734.0,397.5 752.0,388.5 752.0,516.0 734.0,525.0" fill="#196c2e" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="734.0,379.5 752.0,388.5 734.0,397.5 716.0,388.5" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
-</g><text x="734.0" y="373.5" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">34</text><text x="734.0" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Dec</text>
+<polygon points="716.0,381.0 734.0,390.0 734.0,525.0 716.0,516.0" fill="#2ea043" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="734.0,390.0 752.0,381.0 752.0,516.0 734.0,525.0" fill="#196c2e" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="734.0,372.0 752.0,381.0 734.0,390.0 716.0,381.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+</g><text x="734.0" y="366.0" text-anchor="middle" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">36</text><text x="734.0" y="554" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Dec</text>
   
   <!-- 3D Drop Shadow -->
   <rect x="808.5" y="272.0" width="366.0" height="326.0" rx="16.0" fill="rgba(0,0,0,0.55)" />

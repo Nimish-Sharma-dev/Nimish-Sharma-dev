@@ -25,7 +25,7 @@
   <a href="https://github.com/Nimish-Sharma-dev/Achilles"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-3.svg" width="49%" alt="Achilles" /></a>
   <a href="https://github.com/Nimish-Sharma-dev/burrow-"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-4.svg" width="49%" alt="burrow-" /></a>
   <a href="https://github.com/Nimish-Sharma-dev/Pengu"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-5.svg" width="49%" alt="Pengu" /></a>
-  <a href="https://github.com/Nimish-Sharma-dev/Desktop_pet_study_along"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-6.svg" width="49%" alt="Desktop_pet_study_along" /></a>
+  <a href="https://github.com/Nimish-Sharma-dev/Pocket-Ponzi"><img src="https://raw.githubusercontent.com/Nimish-Sharma-dev/Nimish-Sharma-dev/main/assets/repo-6.svg" width="49%" alt="Pocket-Ponzi" /></a>
 </p>
 <!-- TOP-REPOS:END -->
 
