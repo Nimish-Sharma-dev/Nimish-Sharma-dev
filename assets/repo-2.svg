@@ -65,9 +65,9 @@
 <polygon points="513.0,144.8 520.0,141.0 520.0,145.0 513.0,148.8" fill="#111822" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
 <polygon points="513.0,137.2 520.0,141.0 513.0,144.8 506.0,141.0" fill="#2a3444" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
 </g><g>
-<polygon points="523.0,144.0 530.0,147.8 530.0,151.8 523.0,148.0" fill="#1c2430" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="530.0,147.8 537.0,144.0 537.0,148.0 530.0,151.8" fill="#111822" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="530.0,140.2 537.0,144.0 530.0,147.8 523.0,144.0" fill="#2a3444" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+<polygon points="523.0,137.6 530.0,141.4 530.0,151.8 523.0,148.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="530.0,141.4 537.0,137.6 537.0,148.0 530.0,151.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="530.0,133.8 537.0,137.6 530.0,141.4 523.0,137.6" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
 </g><g>
 <polygon points="540.0,95.0 547.0,98.8 547.0,148.8 540.0,145.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
 <polygon points="547.0,98.8 554.0,95.0 554.0,145.0 547.0,148.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
