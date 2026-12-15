@@ -89,5 +89,5 @@
   <rect x="260" y="142" width="136" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
   <line x1="272" y1="158" x2="288" y2="158" stroke="#39d353" stroke-width="1.8" stroke-linecap="round" />
   <circle cx="280" cy="158" r="3.4" fill="#0d1422" stroke="#39d353" stroke-width="1.8" />
-  <text x="295" y="162" fill="#39d353" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">6 commits</text>
+  <text x="295" y="162" fill="#39d353" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">7 commits</text>
 </svg>
