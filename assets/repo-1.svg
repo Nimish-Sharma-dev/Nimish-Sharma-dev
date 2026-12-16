@@ -77,7 +77,7 @@
   <!-- Bottom Metrics Pills -->
   <rect x="26" y="142" width="108" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
   <polygon points="43,151 45.2,155.5 50,156.2 46.5,159.6 47.3,164.4 43,162.1 38.7,164.4 39.5,159.6 36,156.2 40.8,155.5" fill="#f59e0b" />
-  <text x="57" y="162" fill="#f59e0b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">3 stars</text>
+  <text x="57" y="162" fill="#f59e0b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">2 stars</text>
 
   <rect x="144" y="142" width="106" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
   <circle cx="159" cy="153" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.6" />
