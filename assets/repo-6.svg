@@ -5,7 +5,7 @@
       <stop offset="100%" stop-color="#0b101b" />
     </linearGradient>
     <linearGradient id="repoBorder6" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#39d353" stop-opacity="0.85" />
+      <stop offset="0%" stop-color="#3572A5" stop-opacity="0.85" />
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45" />
     </linearGradient>
   </defs>
@@ -28,12 +28,12 @@
   <text x="48" y="39" text-anchor="middle" fill="#7ee787" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800">#06</text>
 
   <!-- Language Pill -->
-  <circle cx="90" cy="35" r="5" fill="#39d353" />
-  <text x="102" y="39" fill="#c9d1d9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600">Code</text>
+  <circle cx="90" cy="35" r="5" fill="#3572A5" />
+  <text x="102" y="39" fill="#c9d1d9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600">Python</text>
 
   <!-- 3D Extruded Repo Title -->
-  <text x="28" y="80" fill="#07130d" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900">Pocket-Ponzi</text>
-  <text x="26" y="78" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900">Pocket-Ponzi</text>
+  <text x="28" y="80" fill="#07130d" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900">Normnative-</text>
+  <text x="26" y="78" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900">Normnative-</text>
 
   <!-- Description -->
   <text x="26" y="106" fill="#9fb0c7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13">Crafted with code and curiosity.</text>
@@ -41,13 +41,13 @@
   <!-- Mini 3D Momentum Skyline -->
   <text x="484" y="38" text-anchor="middle" fill="#6e8099" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="0.8">3D MOMENTUM</text>
   <g>
-<polygon points="421.0,144.0 428.0,147.8 428.0,151.8 421.0,148.0" fill="#1c2430" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="428.0,147.8 435.0,144.0 435.0,148.0 428.0,151.8" fill="#111822" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="428.0,140.2 435.0,144.0 428.0,147.8 421.0,144.0" fill="#2a3444" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+<polygon points="421.0,98.0 428.0,101.8 428.0,151.8 421.0,148.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="428.0,101.8 435.0,98.0 435.0,148.0 428.0,151.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="428.0,94.2 435.0,98.0 428.0,101.8 421.0,98.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
 </g><g>
-<polygon points="438.0,141.0 445.0,144.8 445.0,148.8 438.0,145.0" fill="#1c2430" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="445.0,144.8 452.0,141.0 452.0,145.0 445.0,148.8" fill="#111822" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="445.0,137.2 452.0,141.0 445.0,144.8 438.0,141.0" fill="#2a3444" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+<polygon points="438.0,126.4 445.0,130.2 445.0,148.8 438.0,145.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="445.0,130.2 452.0,126.4 452.0,145.0 445.0,148.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="445.0,122.6 452.0,126.4 445.0,130.2 438.0,126.4" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
 </g><g>
 <polygon points="455.0,144.0 462.0,147.8 462.0,151.8 455.0,148.0" fill="#1c2430" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
 <polygon points="462.0,147.8 469.0,144.0 469.0,148.0 462.0,151.8" fill="#111822" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
@@ -69,9 +69,9 @@
 <polygon points="530.0,147.8 537.0,144.0 537.0,148.0 530.0,151.8" fill="#111822" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
 <polygon points="530.0,140.2 537.0,144.0 530.0,147.8 523.0,144.0" fill="#2a3444" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
 </g><g>
-<polygon points="540.0,95.0 547.0,98.8 547.0,148.8 540.0,145.0" fill="#238636" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="547.0,98.8 554.0,95.0 554.0,145.0 547.0,148.8" fill="#14532d" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
-<polygon points="547.0,91.2 554.0,95.0 547.0,98.8 540.0,95.0" fill="#58e870" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
+<polygon points="540.0,141.0 547.0,144.8 547.0,148.8 540.0,145.0" fill="#1c2430" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="547.0,144.8 554.0,141.0 554.0,145.0 547.0,148.8" fill="#111822" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" stroke-linejoin="round" />
+<polygon points="547.0,137.2 554.0,141.0 547.0,144.8 540.0,141.0" fill="#2a3444" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" stroke-linejoin="round" />
 </g>
 
   <!-- Bottom Metrics Pills -->
@@ -89,5 +89,5 @@
   <rect x="260" y="142" width="136" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
   <line x1="272" y1="158" x2="288" y2="158" stroke="#39d353" stroke-width="1.8" stroke-linecap="round" />
   <circle cx="280" cy="158" r="3.4" fill="#0d1422" stroke="#39d353" stroke-width="1.8" />
-  <text x="295" y="162" fill="#39d353" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">7 commits</text>
+  <text x="295" y="162" fill="#39d353" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">9 commits</text>
 </svg>
