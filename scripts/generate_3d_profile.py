@@ -138,11 +138,38 @@ def esc(value: Any) -> str:
 
 def truncate(text: str | None, max_len: int) -> str:
     if not text:
-        return "Crafted with code and curiosity."
+        return "No description provided."
     clean = " ".join(text.strip().split())
     if len(clean) <= max_len:
         return clean
     return clean[: max_len - 1].rstrip() + "…"
+
+
+def wrap_lines(text: str, width: int = 72, max_lines: int = 2) -> list[str]:
+    clean = " ".join((text or "").strip().split())
+    if not clean:
+        return ["No description provided."]
+    words = clean.split(" ")
+    lines: list[str] = []
+    cur = ""
+    for w in words:
+        cand = f"{cur} {w}".strip()
+        if len(cand) <= width:
+            cur = cand
+        else:
+            if cur:
+                lines.append(cur)
+                if len(lines) == max_lines:
+                    last = lines[-1]
+                    lines[-1] = (last[: width - 1].rstrip() + "…") if len(last) >= width else (last + "…")
+                    return lines
+            cur = w
+    if cur:
+        lines.append(cur)
+    if len(lines) > max_lines:
+        lines = lines[:max_lines]
+        lines[-1] = lines[-1][: width - 1].rstrip() + "…"
+    return lines
 
 
 def fmt_num(n: int) -> str:
@@ -461,7 +488,7 @@ def compute_metrics(user: dict[str, Any]) -> dict[str, Any]:
         enriched_repos.append(
             {
                 "name": r["name"],
-                "description": truncate(r.get("description"), 64),
+                "description": (r.get("description") or "").strip(),
                 "url": r["url"],
                 "stars": stars,
                 "forks": forks,
@@ -811,72 +838,118 @@ def render_progress_svg(metrics: dict[str, Any]) -> str:
 
 
 def render_repo_card_svg(repo: dict[str, Any], rank: int) -> str:
-    w, h = 580, 212
-    accent = repo["lang_color"] or "#39d353"
-    buckets = repo["buckets"]
-    max_b = max(buckets) if any(buckets) else 1
+    w, h = 580, 138
+    accent = repo["lang_color"] or "#8b949e"
+    repo_name = truncate(repo["name"], 44)
+    raw_desc = (repo.get("description") or "").strip()
+    is_empty_desc = (not raw_desc) or raw_desc == "Crafted with code and curiosity."
+    desc_lines = ["No description provided."] if is_empty_desc else wrap_lines(raw_desc, width=74, max_lines=2)
+    desc_color = "#6e7681" if is_empty_desc else "#8b949e"
 
-    # Mini 3D isometric momentum skyline on right side of card
-    mini_bars = []
-    for idx, val in enumerate(buckets):
-        bx = 428 + idx * 17
-        by = 148 - (idx % 2) * 3
-        bh = 6.0 + (val / max_b) * 44.0 if val > 0 else 4.0
-        tf = "#58e870" if val > 0 else "#2a3444"
-        lf = "#238636" if val > 0 else "#1c2430"
-        rf = "#14532d" if val > 0 else "#111822"
-        mini_bars.append(iso_cube_svg(bx, by, 7, 3.8, bh, tf, lf, rf, shadow=False))
+    # Format optional updated date
+    updated_label = ""
+    pushed_at = (repo.get("pushed_at") or "")[:10]
+    if pushed_at:
+        try:
+            pd = dt.date.fromisoformat(pushed_at)
+            updated_label = f"Updated {pd.strftime('%b %d, %Y')}"
+        except ValueError:
+            updated_label = ""
 
-    rank_str = f"#{rank:02d}"
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
-  <defs>
-    <linearGradient id="repoBg{rank}" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#121a2b" />
-      <stop offset="100%" stop-color="#0b101b" />
-    </linearGradient>
-    <linearGradient id="repoBorder{rank}" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="{esc(accent)}" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45" />
-    </linearGradient>
-  </defs>
+    # Octicon paths (GitHub Primer 16x16)
+    repo_icon = (
+        '<path fill="#8b949e" fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75'
+        'v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072'
+        ' 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25'
+        'a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0'
+        'L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>'
+    )
+    star_icon = (
+        '<path fill="#8b949e" fill-rule="evenodd" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612'
+        'a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98'
+        'a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75'
+        ' 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664'
+        'l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183'
+        '-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/>'
+    )
+    fork_icon = (
+        '<path fill="#8b949e" fill-rule="evenodd" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0'
+        ' .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0'
+        'V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75'
+        ' 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/>'
+    )
+    commit_icon = (
+        '<path fill="#8b949e" fill-rule="evenodd" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5'
+        'h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>'
+    )
 
-  {extruded_panel(8, 6, 554, 190, depth=10, rx=16, face_fill=f"url(#repoBg{rank})", border_stroke=f"url(#repoBorder{rank})")}
+    desc_svg_parts = []
+    for i, line in enumerate(desc_lines):
+        desc_svg_parts.append(
+            f'<text x="22" y="{66 + i * 18}" fill="{desc_color}" font-family="{FONT_SANS}" font-size="13">{esc(line)}</text>'
+        )
+    desc_svg = "\n  ".join(desc_svg_parts)
 
-  <!-- Rank 3D Pill -->
-  <rect x="26" y="24" width="44" height="22" rx="6" fill="rgba(57,211,83,0.14)" stroke="rgba(57,211,83,0.5)" stroke-width="1" />
-  <text x="48" y="39" text-anchor="middle" fill="#7ee787" font-family="{FONT_MONO}" font-size="11.5" font-weight="800">{rank_str}</text>
+    # Bottom metadata row positioned dynamically left-to-right (no overlaps, no pill boxes!)
+    lang_name = repo["lang"] or "Code"
+    stars = int(repo["stars"])
+    forks = int(repo["forks"])
+    commits = int(repo["commits"])
+    commit_label = f"{commits} commit" if commits == 1 else f"{commits} commits"
 
-  <!-- Language Pill -->
-  <circle cx="90" cy="35" r="5" fill="{esc(accent)}" />
-  <text x="102" y="39" fill="#c9d1d9" font-family="{FONT_MONO}" font-size="12" font-weight="600">{esc(repo['lang'])}</text>
+    fx = 22.0
+    footer_parts: list[str] = []
+    # Language dot + label
+    footer_parts.append(f'<circle cx="{fx + 5.5:.1f}" cy="112" r="5.5" fill="{esc(accent)}" />')
+    footer_parts.append(
+        f'<text x="{fx + 16:.1f}" y="116" fill="#8b949e" font-family="{FONT_SANS}" font-size="12">{esc(lang_name)}</text>'
+    )
+    fx += 16 + len(lang_name) * 6.8 + 18
 
-  <!-- 3D Extruded Repo Title -->
-  <text x="28" y="80" fill="#07130d" font-family="{FONT_SANS}" font-size="22" font-weight="900">{esc(truncate(repo['name'], 26))}</text>
-  <text x="26" y="78" fill="#ffffff" font-family="{FONT_SANS}" font-size="22" font-weight="900">{esc(truncate(repo['name'], 26))}</text>
+    # Stars
+    footer_parts.append(f'<g transform="translate({fx:.1f}, 105) scale(0.8125)">{star_icon}</g>')
+    s_txt = str(stars)
+    footer_parts.append(
+        f'<text x="{fx + 17:.1f}" y="116" fill="#8b949e" font-family="{FONT_SANS}" font-size="12">{s_txt}</text>'
+    )
+    fx += 17 + len(s_txt) * 7.0 + 18
+
+    # Forks
+    footer_parts.append(f'<g transform="translate({fx:.1f}, 105) scale(0.8125)">{fork_icon}</g>')
+    f_txt = str(forks)
+    footer_parts.append(
+        f'<text x="{fx + 17:.1f}" y="116" fill="#8b949e" font-family="{FONT_SANS}" font-size="12">{f_txt}</text>'
+    )
+    fx += 17 + len(f_txt) * 7.0 + 18
+
+    # Commits
+    footer_parts.append(f'<g transform="translate({fx:.1f}, 105) scale(0.8125)">{commit_icon}</g>')
+    footer_parts.append(
+        f'<text x="{fx + 18:.1f}" y="116" fill="#8b949e" font-family="{FONT_SANS}" font-size="12">{esc(commit_label)}</text>'
+    )
+
+    if updated_label:
+        footer_parts.append(
+            f'<text x="558" y="116" text-anchor="end" fill="#6e7681" font-family="{FONT_SANS}" font-size="11.5">{esc(updated_label)}</text>'
+        )
+
+    footer_svg = "\n  ".join(footer_parts)
+
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(repo['name'])}">
+  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Header: repo icon, title, Public badge -->
+  <g transform="translate(22, 22) scale(0.9375)">{repo_icon}</g>
+  <text x="44" y="34" fill="#58a6ff" font-family="{FONT_SANS}" font-size="15.5" font-weight="600">{esc(repo_name)}</text>
+
+  <rect x="512" y="19" width="46" height="20" rx="10" fill="none" stroke="#30363d" stroke-width="1" />
+  <text x="535" y="33" text-anchor="middle" fill="#8b949e" font-family="{FONT_SANS}" font-size="10.5" font-weight="500">Public</text>
 
   <!-- Description -->
-  <text x="26" y="106" fill="#9fb0c7" font-family="{FONT_SANS}" font-size="13">{esc(truncate(repo['description'], 52))}</text>
+  {desc_svg}
 
-  <!-- Mini 3D Momentum Skyline -->
-  <text x="484" y="38" text-anchor="middle" fill="#6e8099" font-family="{FONT_MONO}" font-size="10" letter-spacing="0.8">3D MOMENTUM</text>
-  {"".join(mini_bars)}
-
-  <!-- Bottom Metrics Pills -->
-  <rect x="26" y="142" width="108" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
-  <polygon points="43,151 45.2,155.5 50,156.2 46.5,159.6 47.3,164.4 43,162.1 38.7,164.4 39.5,159.6 36,156.2 40.8,155.5" fill="#f59e0b" />
-  <text x="57" y="162" fill="#f59e0b" font-family="{FONT_MONO}" font-size="12.5" font-weight="700">{repo['stars']} stars</text>
-
-  <rect x="144" y="142" width="106" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
-  <circle cx="159" cy="153" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.6" />
-  <circle cx="167" cy="153" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.6" />
-  <circle cx="163" cy="164" r="2.2" fill="none" stroke="#38bdf8" stroke-width="1.6" />
-  <path d="M159,155.2 v2.5 c0,1.6 1.5,2.3 4,2.3 c2.5,0 4,-0.7 4,-2.3 v-2.5 M163,160 v1.8" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" />
-  <text x="176" y="162" fill="#38bdf8" font-family="{FONT_MONO}" font-size="12.5" font-weight="700">{repo['forks']} forks</text>
-
-  <rect x="260" y="142" width="136" height="32" rx="8" fill="#0d1422" stroke="#1f2b3e" stroke-width="1" />
-  <line x1="272" y1="158" x2="288" y2="158" stroke="#39d353" stroke-width="1.8" stroke-linecap="round" />
-  <circle cx="280" cy="158" r="3.4" fill="#0d1422" stroke="#39d353" stroke-width="1.8" />
-  <text x="295" y="162" fill="#39d353" font-family="{FONT_MONO}" font-size="12.5" font-weight="700">{repo['commits']} commits</text>
+  <!-- Footer metadata -->
+  {footer_svg}
 </svg>
 """
     return svg

@@ -4,7 +4,7 @@
 
 <br />
 
-### 🚀 Top Repositories
+### Top Repositories
 
 <!-- TOP-REPOS:START -->
 <p align="center">
