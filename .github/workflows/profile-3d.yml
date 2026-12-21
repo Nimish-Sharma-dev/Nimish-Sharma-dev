@@ -29,6 +29,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Generate GitHub Metrics Dashboard
+        run: python3 scripts/generate_metrics.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: ${{ github.repository_owner }}
+
       - name: Generate 3D Hero, Progression & Top Repo Cards
         run: python3 scripts/generate_3d_profile.py
         env:
