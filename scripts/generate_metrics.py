@@ -143,10 +143,37 @@ query($login: String!) {
         defaultBranchRef {
           target {
             ... on Commit {
-              history(first: 50) {
+              history(first: 100) {
                 totalCount
                 nodes {
                   committedDate
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+"""
+
+DIFF_QUERY = """
+query($login: String!) {
+  user(login: $login) {
+    repositories(
+      first: 20
+      ownerAffiliations: OWNER
+      isFork: false
+      privacy: PUBLIC
+      orderBy: { field: PUSHED_AT, direction: DESC }
+    ) {
+      nodes {
+        defaultBranchRef {
+          target {
+            ... on Commit {
+              history(first: 20) {
+                nodes {
                   additions
                   deletions
                 }
@@ -243,8 +270,12 @@ def fetch_graphql(username: str, token: str) -> dict[str, Any]:
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        raw = json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            raw = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="ignore")[:500]
+        raise RuntimeError(f"GraphQL HTTP {exc.code}: {body}") from exc
     if "errors" in raw and not (raw.get("data") or {}).get("user"):
         raise RuntimeError(f"GraphQL error: {raw['errors']}")
     user = raw["data"]["user"]
@@ -253,8 +284,42 @@ def fetch_graphql(username: str, token: str) -> dict[str, Any]:
     return user
 
 
+def fetch_diff_totals(username: str, token: str) -> tuple[int, int]:
+    """Fetch recent commit additions/deletions via a small query so main GraphQL stays fast."""
+    payload = json.dumps({"query": DIFF_QUERY, "variables": {"login": username}}).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": f"{username}-metrics-generator",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            raw = json.loads(resp.read().decode("utf-8"))
+        nodes = (((raw.get("data") or {}).get("user") or {}).get("repositories") or {}).get("nodes") or []
+        adds = 0
+        dels = 0
+        for r in nodes:
+            if not r:
+                continue
+            ref = r.get("defaultBranchRef")
+            hist = (((ref or {}).get("target") or {}).get("history") or {}).get("nodes") or []
+            for c in hist:
+                if not c:
+                    continue
+                adds += int(c.get("additions") or 0)
+                dels += int(c.get("deletions") or 0)
+        return adds, dels
+    except Exception:
+        return 0, 0
+
+
 def normalize_graphql(user: dict[str, Any]) -> dict[str, Any]:
-    repos = user["repositories"]["nodes"]
+    repos = [r for r in (user["repositories"]["nodes"] or []) if r]
     cc = user["contributionsCollection"]
     cal = cc["contributionCalendar"]
 
@@ -298,11 +363,15 @@ def normalize_graphql(user: dict[str, Any]) -> dict[str, Any]:
 
     for idx, r in enumerate(repos):
         name_l = (r.get("name") or "").lower()
-        for tnode in (r.get("repositoryTopics") or {}).get("nodes", []):
+        for tnode in ((r.get("repositoryTopics") or {}).get("nodes") or []):
+            if not tnode:
+                continue
             tname = ((tnode.get("topic") or {}).get("name") or "").lower()
             if tname:
                 topics_counter[tname] += 1
-        for edge in (r.get("languages") or {}).get("edges", []):
+        for edge in ((r.get("languages") or {}).get("edges") or []):
+            if not edge or not edge.get("node"):
+                continue
             lname = edge["node"]["name"]
             size = int(edge["size"] or 0)
             lang_bytes[lname] += size
@@ -1072,7 +1141,11 @@ def render_isometric_calendar(
 
 
 def render_svg(data: dict[str, Any]) -> str:
-    W, H = 1200, 600
+    # Full-width 2-column metrics card (no duplicate top bar or avatar sidebar —
+    # GitHub's own profile UI already displays both next to README.md).
+    W, H = 880, 544
+    OX = -305.0   # Centers MX=334..1156 evenly (29px left/right margins)
+    OY = -43.0    # Centers y=67..563 evenly (24px top/bottom margins)
     days = data["days"]
     cur_streak, max_streak, avg_active, active_days = compute_streaks_and_avg(days)
     avg_daily = data["total_contributions"] / max(len(days), 1)
@@ -1080,13 +1153,9 @@ def render_svg(data: dict[str, Any]) -> str:
 
     # Palette (exact GitHub Dark / lowlighter/metrics match)
     BG = "#0d1117"
-    HEADER_BG = "#161b22"
     BLUE = "#388bfd"
     TEXT = "#8b949e"
     TEXT_DIM = "#6e7681"
-    TEXT_BRIGHT = "#e6edf3"
-    GREEN = "#39d353"
-    GREEN_MID = "#2ea043"
     TRACK = "#21262d"
 
     parts: list[str] = []
@@ -1096,12 +1165,6 @@ def render_svg(data: dict[str, Any]) -> str:
     )
     parts.append(
         f"""<defs>
-  <clipPath id="avatar-clip">
-    <circle cx="166" cy="186" r="94"/>
-  </clipPath>
-  <clipPath id="mini-avatar-clip">
-    <circle cx="342" cy="76" r="8.5"/>
-  </clipPath>
   <linearGradient id="bar-green" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0%" stop-color="#3fb950"/>
     <stop offset="100%" stop-color="#238636"/>
@@ -1109,10 +1172,6 @@ def render_svg(data: dict[str, Any]) -> str:
   <linearGradient id="hbar-green" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#2ea043"/>
     <stop offset="100%" stop-color="#3fb950"/>
-  </linearGradient>
-  <linearGradient id="top-bar-grad" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#1c2128"/>
-    <stop offset="100%" stop-color="{HEADER_BG}"/>
   </linearGradient>
   <style>
     .sans {{ font-family: {FONT_SANS}; }}
@@ -1125,66 +1184,16 @@ def render_svg(data: dict[str, Any]) -> str:
 </defs>"""
     )
 
-    # Background + Top GitHub-style header bar
-    parts.append(f'<rect width="{W}" height="{H}" rx="0" fill="{BG}"/>')
-    parts.append(f'<rect x="0" y="0" width="{W}" height="54" fill="url(#top-bar-grad)"/>')
-    parts.append('<line x1="0" y1="54" x2="1200" y2="54" stroke="#21262d" stroke-width="1"/>')
-    parts.append(f'<g transform="translate(74, 11) scale(2.0)">{ICONS["github_mark"]}</g>')
+    # Seamless GitHub dark canvas + translate content grid to fill viewBox cleanly
+    parts.append(f'<rect width="{W}" height="{H}" fill="{BG}"/>')
+    parts.append(f'<g transform="translate({OX:.1f}, {OY:.1f})">')
 
     # ---------------------------------------------------------
-    # LEFT SIDEBAR (Profile avatar + GitHub metrics branding)
-    # ---------------------------------------------------------
-    parts.append('<circle cx="166" cy="186" r="97" fill="#0d1117" stroke="#30363d" stroke-width="2.2"/>')
-    avatar_uri = data.get("avatar_data_uri")
-    if avatar_uri:
-        parts.append(
-            f'<image x="72" y="92" width="188" height="188" preserveAspectRatio="xMidYMid slice" '
-            f'clip-path="url(#avatar-clip)" href="{avatar_uri}"/>'
-        )
-    else:
-        # Clean fallback geometric monogram avatar
-        initials = "".join(p[0] for p in data["name"].split()[:2]).upper() or "NS"
-        parts.append('<circle cx="166" cy="186" r="94" fill="#161b22"/>')
-        parts.append(
-            f'<text x="166" y="206" text-anchor="middle" class="sans" font-size="64" font-weight="800" fill="{BLUE}">{esc(initials)}</text>'
-        )
-    # Subtle inner vignette ring so bright avatars sit smoothly in dark theme
-    parts.append('<circle cx="166" cy="186" r="94" fill="none" stroke="#0d1117" stroke-opacity="0.35" stroke-width="4"/>')
-
-    # Bottom-right overlapping badge (matching reference screenshot!)
-    parts.append('<circle cx="238" cy="256" r="15" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>')
-    parts.append(icon("sparkles", 230, 248, 16))
-
-    # Left sidebar text stack
-    parts.append(
-        f'<text x="166" y="324" text-anchor="middle" class="sans" font-size="25" font-weight="700" fill="{TEXT_BRIGHT}">GitHub metrics</text>'
-    )
-    parts.append(
-        f'<text x="166" y="350" text-anchor="middle" class="sans" font-size="14.5" fill="{TEXT}">{esc(data["login"])}</text>'
-    )
-    parts.append(
-        f'<text x="166" y="388" text-anchor="middle" class="sans" font-size="12.5" fill="#c9d1d9">{esc(data["bio"])}</text>'
-    )
-    # Link row
-    link_label = data["website"].replace("https://", "").replace("http://", "").rstrip("/") if data.get("website") else f"github.com/{data['login']}"
-    parts.append(icon("link", 76, 415, 13, "#8b949e"))
-    parts.append(f'<text x="95" y="426" class="sans" font-size="12" fill="#c9d1d9">{esc(link_label)}</text>')
-    # Location row
-    parts.append(icon("location", 76, 439, 13, "#8b949e"))
-    parts.append(f'<text x="95" y="450" class="sans" font-size="12" fill="{TEXT}">{esc(data["location"])}</text>')
-
-    # ---------------------------------------------------------
-    # MIDDLE COLUMN (x=330..732): Header, Stats, Habits, Tech
+    # LEFT COLUMN (originally x=334..726 -> now x=26..418)
     # ---------------------------------------------------------
     MX = 334
-    if avatar_uri:
-        parts.append('<circle cx="342" cy="76" r="9.3" fill="#161b22" stroke="#30363d" stroke-width="0.9"/>')
-        parts.append(
-            f'<image x="333.5" y="67.5" width="17" height="17" preserveAspectRatio="xMidYMid slice" '
-            f'clip-path="url(#mini-avatar-clip)" href="{avatar_uri}"/>'
-        )
-    else:
-        parts.append(icon("github_mark", MX, 68, 15, BLUE))
+    # Subtle blue Octicon header mark (no duplicate profile photo)
+    parts.append(f'<g transform="translate({MX}, 67) scale(1.0)">{ICONS["github_mark"].replace("#f0f6fc", BLUE)}</g>')
     parts.append(f'<text x="{MX + 24}" y="82" class="title-blue" font-size="22">{esc(data["name"])}</text>')
 
     # Top metadata 2-col row
@@ -1220,7 +1229,12 @@ def render_svg(data: dict[str, Any]) -> str:
         ("tag", f"{fmt_int(data['releases'])} Releases"),
         ("package", f"{fmt_int(data['prs'])} Pull Requests" if data["packages"] == 0 else f"{fmt_int(data['packages'])} Packages"),
         ("database", fmt_size_kb(data["disk_usage_kb"])),
-        ("diff", f"{fmt_compact(data['additions'])} added, {fmt_compact(data['deletions'])} removed"),
+        (
+            "diff",
+            f"{fmt_compact(data['additions'])} added, {fmt_compact(data['deletions'])} removed"
+            if (data["additions"] or data["deletions"])
+            else f"{fmt_int(data['total_contributions'])} contributions (1y)",
+        ),
     ]
     for i, (ic, txt) in enumerate(left_stats):
         yy = 166 + i * 16.5
@@ -1404,7 +1418,7 @@ def render_svg(data: dict[str, Any]) -> str:
     parts.append(f'<rect x="{CX}" y="{pb_y}" width="{w_green:.1f}" height="{pb_h}" fill="#3fb950"/>')
     parts.append(f'<rect x="{CX + w_green:.1f}" y="{pb_y}" width="{w_purple:.1f}" height="{pb_h}" fill="#8957e5"/>')
     parts.append("</g>")
-
+    parts.append("</g>")
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
 
@@ -1423,7 +1437,10 @@ def main() -> int:
         print(f"Fetching live GraphQL metrics for {args.username}...")
         raw_user = fetch_graphql(args.username, token)
         data = normalize_graphql(raw_user)
-        data["avatar_data_uri"] = fetch_avatar_data_uri(data.get("avatar_url"))
+        adds, dels = fetch_diff_totals(args.username, token)
+        if adds or dels:
+            data["additions"] = adds
+            data["deletions"] = dels
     else:
         print(f"No GITHUB_TOKEN found; using public endpoints / cache for {args.username}...")
         data = fetch_public_fallback(args.username, cache_dir=cache_dir)
