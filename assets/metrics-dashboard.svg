@@ -48,9 +48,9 @@
 <g transform="translate(334.0,199.0) scale(0.7188)"><path fill="#8b949e" fill-rule="evenodd" d="M8.878.392a1.75 1.75 0 00-1.756 0l-5.25 3.045A1.75 1.75 0 001 4.951v6.098c0 .624.332 1.2.872 1.514l5.25 3.045a1.75 1.75 0 001.756 0l5.25-3.045A1.75 1.75 0 0015 11.049V4.951c0-.624-.332-1.2-.872-1.514L8.878.392zM7.875 1.69a.25.25 0 01.25 0l4.63 2.685L8 7.133 3.245 4.375l4.63-2.685zM2.5 5.677v5.372c0 .09.047.171.125.216l4.625 2.683V8.432L2.5 5.677zm6.25 8.271l4.625-2.683a.25.25 0 00.125-.216V5.677L8.75 8.432v5.516z"/></g>
 <text x="351" y="208.5" class="stat">21 Pull Requests</text>
 <g transform="translate(334.0,215.5) scale(0.7188)"><path fill="#8b949e" fill-rule="evenodd" d="M2.5 3.5c0-.133.058-.318.282-.55.227-.237.592-.484 1.1-.708C4.899 1.795 6.354 1.5 8 1.5c1.647 0 3.102.295 4.117.742.51.224.874.47 1.101.707.224.233.282.418.282.551 0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 5.205 9.646 5.5 8 5.5c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707-.224-.233-.282-.418-.282-.551zM1 3.5c0-.626.292-1.165.7-1.59.406-.422.955-.744 1.583-1.02C4.539.335 6.224 0 8 0s3.461.335 4.717.89c.628.276 1.177.598 1.583 1.02.408.425.7.964.7 1.59v9c0 .626-.292 1.165-.7 1.59-.406.422-.955.744-1.583 1.02C11.461 15.665 9.776 16 8 16s-3.461-.335-4.717-.89c-.628-.276-1.177-.598-1.583-1.02A2.248 2.248 0 011 12.5v-9zM2.5 10.22v2.28c0 .133.058.318.282.55.227.237.592.484 1.1.708C4.899 14.205 6.354 14.5 8 14.5c1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.28c-.214.11-.443.214-.683.32-1.256.554-2.941.89-4.817.89s-3.561-.336-4.817-.89a7.63 7.63 0 01-.683-.32zm0-4.5v2.28c0 .133.058.318.282.55.227.237.592.484 1.1.708C4.899 9.705 6.354 10 8 10c1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551V5.72c-.214.11-.443.214-.683.32-1.256.554-2.941.89-4.817.89s-3.561-.336-4.817-.89a7.63 7.63 0 01-.683-.32z"/></g>
-<text x="351" y="225.0" class="stat">195.8 MB used</text>
+<text x="351" y="225.0" class="stat">195.9 MB used</text>
 <g transform="translate(334.0,232.0) scale(0.7188)"><path fill="#8b949e" fill-rule="evenodd" d="M8.75 1.75a.75.75 0 00-1.5 0V5H4a.75.75 0 000 1.5h3.25v3.25a.75.75 0 001.5 0V6.5H12A.75.75 0 0012 5H8.75V1.75zM4 13a.75.75 0 000 1.5h8a.75.75 0 100-1.5H4z"/></g>
-<text x="351" y="241.5" class="stat">5.08m added, 21.1k removed</text>
+<text x="351" y="241.5" class="stat">5.08m added, 21.8k removed</text>
 <g transform="translate(534.0,166.0) scale(0.7188)"><path fill="#8b949e" fill-rule="evenodd" d="M4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.565 20.565 0 008 13.393a20.561 20.561 0 003.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.75.75 0 01-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5zM8 14.25l-.345.666-.002-.001-.006-.003-.018-.01a7.643 7.643 0 01-.31-.17 22.075 22.075 0 01-3.434-2.414C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.045 5.231-3.885 6.818a22.08 22.08 0 01-3.744 2.584l-.018.01-.006.003h-.002L8 14.25z"/></g>
 <text x="551" y="175.5" class="stat">0 Sponsor</text>
 <g transform="translate(534.0,182.5) scale(0.7188)"><path fill="#8b949e" fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694z"/></g>
@@ -62,11 +62,11 @@
 <g transform="translate(334.0,260.0) scale(0.8750)"><path fill="#388bfd" fill-rule="evenodd" d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 01-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 00-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.75.75 0 01-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75zM6 15.25a.75.75 0 01.75-.75h2.5a.75.75 0 010 1.5h-2.5a.75.75 0 01-.75-.75zM5.75 12a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5z"/></g>
 <text x="353" y="272" class="title-blue" font-size="15">Coding habits and recent activity</text>
 <text x="530" y="294" text-anchor="middle" class="sub-blue">Commit activity per time of the day</text>
-<rect x="337.0" y="323.8" width="6" height="34.2" rx="2.5" fill="url(#bar-green)"/>
-<text x="340.0" y="320.3" text-anchor="middle" class="val">26</text>
+<rect x="337.0" y="322.5" width="6" height="35.5" rx="2.5" fill="url(#bar-green)"/>
+<text x="340.0" y="319.0" text-anchor="middle" class="val">27</text>
 <text x="340.0" y="369.0" text-anchor="middle" class="axis">00</text>
-<rect x="353.5" y="352.7" width="6" height="5.3" rx="2.5" fill="url(#bar-green)"/>
-<text x="356.5" y="349.2" text-anchor="middle" class="val">4</text>
+<rect x="353.5" y="351.4" width="6" height="6.6" rx="2.5" fill="url(#bar-green)"/>
+<text x="356.5" y="347.9" text-anchor="middle" class="val">5</text>
 <text x="356.5" y="369.0" text-anchor="middle" class="axis">01</text>
 <rect x="370.0" y="351.4" width="6" height="6.6" rx="2.5" fill="url(#bar-green)"/>
 <text x="373.0" y="347.9" text-anchor="middle" class="val">5</text>
@@ -144,8 +144,8 @@
 <rect x="393.0" y="423.8" width="8" height="30.2" rx="3" fill="url(#bar-green)"/>
 <text x="397.0" y="420.2" text-anchor="middle" class="val">33</text>
 <text x="397.0" y="465.0" text-anchor="middle" class="axis">Tue</text>
-<rect x="417.5" y="430.2" width="8" height="23.8" rx="3" fill="url(#bar-green)"/>
-<text x="421.5" y="426.7" text-anchor="middle" class="val">26</text>
+<rect x="417.5" y="428.3" width="8" height="25.7" rx="3" fill="url(#bar-green)"/>
+<text x="421.5" y="424.8" text-anchor="middle" class="val">28</text>
 <text x="421.5" y="465.0" text-anchor="middle" class="axis">Wed</text>
 <rect x="442.0" y="418.2" width="8" height="35.8" rx="3" fill="url(#bar-green)"/>
 <text x="446.0" y="414.8" text-anchor="middle" class="val">39</text>
@@ -160,17 +160,17 @@
 <text x="584" y="418" text-anchor="end" class="axis" style="fill:#8b949e;font-size:8.5px">TypeScript</text>
 <circle cx="591" cy="415" r="2.8" fill="#3178c6"/>
 <rect x="599" y="411" width="108" height="7.5" rx="3.75" fill="#21262d"/>
-<rect x="599" y="411" width="43.4" height="7.5" rx="3.75" fill="url(#hbar-green)"/>
+<rect x="599" y="411" width="43.6" height="7.5" rx="3.75" fill="url(#hbar-green)"/>
 <text x="712" y="418" class="axis" style="fill:#8b949e;font-size:8px">40%</text>
 <text x="584" y="438" text-anchor="end" class="axis" style="fill:#8b949e;font-size:8.5px">Python</text>
 <circle cx="591" cy="435" r="2.8" fill="#3572A5"/>
 <rect x="599" y="431" width="108" height="7.5" rx="3.75" fill="#21262d"/>
-<rect x="599" y="431" width="35.2" height="7.5" rx="3.75" fill="url(#hbar-green)"/>
-<text x="712" y="438" class="axis" style="fill:#8b949e;font-size:8px">33%</text>
+<rect x="599" y="431" width="34.9" height="7.5" rx="3.75" fill="url(#hbar-green)"/>
+<text x="712" y="438" class="axis" style="fill:#8b949e;font-size:8px">32%</text>
 <text x="584" y="458" text-anchor="end" class="axis" style="fill:#8b949e;font-size:8.5px">JavaScript</text>
 <circle cx="591" cy="455" r="2.8" fill="#f1e05a"/>
 <rect x="599" y="451" width="108" height="7.5" rx="3.75" fill="#21262d"/>
-<rect x="599" y="451" width="16.3" height="7.5" rx="3.75" fill="url(#hbar-green)"/>
+<rect x="599" y="451" width="16.2" height="7.5" rx="3.75" fill="url(#hbar-green)"/>
 <text x="712" y="458" class="axis" style="fill:#8b949e;font-size:8px">15%</text>
 <g transform="translate(334.0,482.0) scale(0.8750)"><path fill="#388bfd" fill-rule="evenodd" d="M14.184 1.143a1.75 1.75 0 00-2.502-.57L.912 7.916a1.75 1.75 0 00-.53 2.32l.447.775a1.75 1.75 0 002.275.702l11.745-5.656a1.75 1.75 0 00.757-2.451l-1.422-2.463zM3.213 10.67L1.75 8.137l1.89-1.289 1.65 2.86-2.077.962zm3.438-1.656L4.872 5.932l3.27-2.231 2.094 3.627-3.585 1.686zm4.953-2.384l-2.223-3.85 2.893-1.974 1.423 2.463a.25.25 0 01-.108.35l-1.985.956v2.055zM8.5 11a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zm-.425 1.414a.75.75 0 011.06.046l2.25 2.5a.75.75 0 11-1.114 1.003l-2.25-2.5a.75.75 0 01.054-1.05zm-2.15 0a.75.75 0 01.054 1.05l-2.25 2.5a.75.75 0 11-1.114-1.003l2.25-2.5a.75.75 0 011.06-.047z"/></g>
 <text x="353" y="494" class="title-blue" font-size="15">Mastered technologies and topics</text>
@@ -366,17 +366,17 @@
 <clipPath id="lang-bar-clip"><rect x="766" y="376" width="390" height="8.5" rx="4.25"/></clipPath>
 <rect x="766" y="376" width="390" height="8.5" rx="4.25" fill="#21262d"/>
 <g clip-path="url(#lang-bar-clip)">
-<rect x="766.00" y="376" width="366.03" height="8.5" fill="#3572A5"/>
-<rect x="1132.03" y="376" width="13.99" height="8.5" fill="#3178c6"/>
-<rect x="1146.02" y="376" width="5.26" height="8.5" fill="#f1e05a"/>
-<rect x="1151.28" y="376" width="2.63" height="8.5" fill="#555555"/>
-<rect x="1153.91" y="376" width="1.23" height="8.5" fill="#fedf5b"/>
-<rect x="1155.14" y="376" width="1.00" height="8.5" fill="#663399"/>
+<rect x="766.00" y="376" width="365.89" height="8.5" fill="#3572A5"/>
+<rect x="1131.89" y="376" width="14.09" height="8.5" fill="#3178c6"/>
+<rect x="1145.98" y="376" width="5.26" height="8.5" fill="#f1e05a"/>
+<rect x="1151.24" y="376" width="2.62" height="8.5" fill="#555555"/>
+<rect x="1153.87" y="376" width="1.23" height="8.5" fill="#fedf5b"/>
+<rect x="1155.10" y="376" width="1.00" height="8.5" fill="#663399"/>
 </g>
 <circle cx="813.8" cy="399.5" r="3.2" fill="#3572A5"/>
 <text x="821.6" y="403.0" class="stat" style="font-size:11px;fill:#c9d1d9">Python <tspan fill="#6e7681">92.8%</tspan></text>
 <circle cx="907.8" cy="399.5" r="3.2" fill="#3178c6"/>
-<text x="915.6" y="403.0" class="stat" style="font-size:11px;fill:#c9d1d9">TypeScript <tspan fill="#6e7681">3.5%</tspan></text>
+<text x="915.6" y="403.0" class="stat" style="font-size:11px;fill:#c9d1d9">TypeScript <tspan fill="#6e7681">3.6%</tspan></text>
 <circle cx="1020.2" cy="399.5" r="3.2" fill="#f1e05a"/>
 <text x="1028.0" y="403.0" class="stat" style="font-size:11px;fill:#c9d1d9">JavaScript <tspan fill="#6e7681">1.3%</tspan></text>
 <circle cx="864.6" cy="419.5" r="3.2" fill="#555555"/>
