@@ -80,8 +80,8 @@
 <rect x="419.5" y="349.5" width="6" height="8.5" rx="2.5" fill="url(#bar-green)"/>
 <text x="422.5" y="346.0" text-anchor="middle" class="val">7</text>
 <text x="422.5" y="369.0" text-anchor="middle" class="axis">05</text>
-<rect x="436.0" y="351.9" width="6" height="6.1" rx="2.5" fill="url(#bar-green)"/>
-<text x="439.0" y="348.4" text-anchor="middle" class="val">5</text>
+<rect x="436.0" y="350.7" width="6" height="7.3" rx="2.5" fill="url(#bar-green)"/>
+<text x="439.0" y="347.2" text-anchor="middle" class="val">6</text>
 <text x="439.0" y="369.0" text-anchor="middle" class="axis">06</text>
 <rect x="452.5" y="355.6" width="6" height="2.4" rx="2.5" fill="url(#bar-green)"/>
 <text x="455.5" y="352.1" text-anchor="middle" class="val">2</text>
@@ -141,8 +141,8 @@
 <rect x="368.5" y="421.4" width="8" height="32.6" rx="3" fill="url(#bar-green)"/>
 <text x="372.5" y="417.9" text-anchor="middle" class="val">37</text>
 <text x="372.5" y="465.0" text-anchor="middle" class="axis">Mon</text>
-<rect x="393.0" y="424.1" width="8" height="29.9" rx="3" fill="url(#bar-green)"/>
-<text x="397.0" y="420.6" text-anchor="middle" class="val">34</text>
+<rect x="393.0" y="423.2" width="8" height="30.8" rx="3" fill="url(#bar-green)"/>
+<text x="397.0" y="419.7" text-anchor="middle" class="val">35</text>
 <text x="397.0" y="465.0" text-anchor="middle" class="axis">Tue</text>
 <rect x="417.5" y="428.5" width="8" height="25.5" rx="3" fill="url(#bar-green)"/>
 <text x="421.5" y="425.0" text-anchor="middle" class="val">29</text>
